@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>my-rclone — Personal Google Drive Sync Client</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; line-height: 1.65; color: #1f2937; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.4rem; }
+    .meta { color: #6b7280; font-size: 0.95rem; margin-bottom: 1.8rem; }
+    .card { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 18px 22px; margin: 18px 0; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid #e5e7eb; font-size: 0.9rem; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <h1>my-rclone</h1>
+  <p class="meta">Personal Desktop OAuth Client for rclone &amp; Google Drive</p>
+
+  <div class="card">
+    <h2>About This Application</h2>
+    <p><strong>my-rclone</strong> is a personal, single-user OAuth desktop application configured solely to allow the open-source <a href="https://rclone.org/" target="_blank" rel="noopener">rclone</a> command-line utility running on the owner's personal workstation to synchronize, archive, and verify files in the owner's own Google Drive account.</p>
+    <p>This application is not offered as a public commercial service, does not operate any remote backend server, and does not collect or process third-party user data.</p>
+  </div>
+
+  <div class="card">
+    <h2>How Google Drive Access Is Used</h2>
+    <ul>
+      <li>Uploading, listing, reading, and checksum-verifying the owner's own files inside Google Drive via rclone.</li>
+      <li>All OAuth tokens remain locally stored on the owner's workstation inside rclone's local configuration file and are transmitted only directly between the owner's device and Google's official API endpoints.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Legal &amp; Policy Links</h2>
+    <ul>
+      <li><a href="./privacy.html">Privacy Policy</a></li>
+      <li><a href="./terms.html">Terms of Service</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    Maintained by GitHub user <a href="https://github.com/lxt15226996276/rclone-gdrive-info">lxt15226996276</a> · Last updated: 2026-12-19
+  </footer>
+</body>
+</html>
